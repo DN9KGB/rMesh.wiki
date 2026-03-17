@@ -1,5 +1,5 @@
-Erstkonfiguration (erforderlich)
+#Erstkonfiguration (erforderlich)
 ...
 
-Optionale Konfigurationen
+#Optionale Konfigurationen
 ...
