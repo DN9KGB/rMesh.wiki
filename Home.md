@@ -6,6 +6,8 @@
 
 rMesh ist ein schlankes Messenger-Protokoll für LoRa-Netzwerke mit einem klaren Ziel: Textnachrichten sicher und zuverlässig über Funk zustellen – so effizient wie möglich. Durch die Konzentration auf die Kommunikation den Verzicht auf unnötige Aussendungen, soll eine Überlastung der Nutzfrequenz, wie sie bei vielen anderen Mesh-Anwendungen zu beobachten ist, verhindert werden.
 
+Das Projekt **rMesh** wurde von Jochen Färber DH1NFJ gestartet und maßgeblich entwickelt. Leider wurde die Weiterentwicklung nach kurzer Zeit eingestellt, weshalb wir das Projekt nun unter eigener Regie weiterführen möchten. Wir fanden rMesh einfach zu gut, um es nicht weiter zu betreiben. Viele andere OMs waren ebenfalls unserer Meinung. rMesh hat einfach etwas ganz Besonderes!
+
 ### Empfangsbestätigung (ACK)
 
 Jede übermittelte Nachricht wird vom Empfänger bestätigt (ACK). Eine Station wiederholt solange die Nachricht, bis sie bestätigt wurde. Bei Überschreitung der erlaubten Versuche, wird die Gegenstation aus den Peers gelöscht und keine Nachricht mehr gesendet, bis ein erneuter **Announce ACK** stattgefunden hat, sich die Stationen also erfolgreich gefunden haben.
