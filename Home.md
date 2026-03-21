@@ -8,17 +8,19 @@ rMesh ist ein schlankes Messenger-Protokoll für LoRa-Netzwerke mit einem klaren
 
 Das Projekt **rMesh** wurde von Jochen Färber DH1NFJ gestartet und maßgeblich entwickelt. Leider wurde die Weiterentwicklung nach kurzer Zeit eingestellt, weshalb wir das Projekt nun unter eigener Regie weiterführen möchten. Wir fanden rMesh einfach zu gut, um es nicht weiter zu betreiben. Viele andere OMs waren ebenfalls unserer Meinung. rMesh hat einfach etwas ganz Besonderes!
 
+rMesh bietet ausschließlich Weboberflächen für die Nutzung durch Anwender. Es ist daher ein Gerät mit Webbrowser (PC, Mobiltelefon, Tablet etc.) erforderlich. Eine Smartphone-App für rMesh existiert nicht, ebensowenig wird die BLE Schnittstelle der Boards unterstützt.
+
 ### Empfangsbestätigung (ACK)
 
 Jede übermittelte Nachricht wird vom Empfänger bestätigt (ACK). Eine Station wiederholt solange die Nachricht, bis sie bestätigt wurde. Bei Überschreitung der erlaubten Versuche, wird die Gegenstation aus den Peers gelöscht und keine Nachricht mehr gesendet, bis ein erneuter **Announce ACK** stattgefunden hat, sich die Stationen also erfolgreich gefunden haben.
 
 ### Was ist ein Announce?
 
-Mit einem Announce machen sich Stationen bekannt. Station A sendet einen **Announce**. Dies wird von Station B gehört. Station B sendet einen **Announce ACK** zurück. Damit wissen beide Stationen, dass sie miteinander kommuniziueren können. Nachrichten werden fortan zwischen beiden Stationen ausgetauscht. Beide Stationen setzen das Rufzeichen der Gegenstation in die Peer-Liste. Auf einen **Announce** können sich auch mehrere andere Stationen zurückmelden.
+Mit einem Announce machen sich Stationen bekannt. Station A sendet einen **Announce**. Dies wird von Station B gehört. Station B sendet einen **Announce ACK** zurück. Damit wissen beide Stationen, dass sie miteinander kommuniziueren können. Nachrichten werden fortan zwischen beiden Stationen ausgetauscht. Beide Stationen setzen das Rufzeichen der Gegenstation in die Peer-Liste. Auf einen **Announce** können sich auch mehrere andere Stationen zurückmelden. Ein Announce wird periodisch automatisch gesendet, kann aber übe rdie WebUI auch manuell ausgelöst werden. Announces werden nicht repeatet. 
 
 ### Was ist die Peer-Liste
 
-Hier stehen alle Stationen drin, welche der Node direkt hört. Wurde mit einer der Stationen ein **Announce ACK** volzogen, erscheint diese Station in grüner Schrift. Ist eine Station in Roter Schrift zu sehen, wurde diese zwar gehört, aber es ist aktuell kein Nachrichtenaustausch möglich (z.B. zu schwaches Signal). Mit jeder Station die hier in grüner Schrift aufgeführt ist, werden Nachrichten ausgetauscht.
+Hier stehen alle Stationen drin, welche ein Node direkt hört. Wurde mit einer der Stationen ein **Announce ACK** volzogen, erscheint diese Station in grüner Schrift. Ist eine Station in Roter Schrift zu sehen, wurde diese zwar gehört, aber es ist aktuell kein Nachrichtenaustausch möglich (z.B. zu schwaches Signal). Mit jeder Station die hier in grüner Schrift aufgeführt ist, werden Nachrichten ausgetauscht.
 
 ### Optimierung der Aussendungen
 
@@ -26,9 +28,9 @@ Wenn Station A eine Nachricht an Station B aussendet, und diese von mehreren Sta
 
 ## Wer ist die Zielgruppe von rMesh?
 
-rMesh hat einen besonderen Anspruch an die Effizienz bei der Übrtragung von Nachrichten in einem Mesh-Netzwerk. Es soll keine Konkurrenz zu anderen Mesh-Systemen wie MeshTastic, MeshCore oder MeshCom darstellen, sondern eine sinnvolle Ergänzung. Derzeit ist es nur für den Einsatz im Amateurfunk konzipiert, da die vorhandenen Beschränkungen (Sendeleistung, Sendezeitbegrenzung) in den freien ISM Bändern noch nicht berücksichtigt werden können. Bei der späteren Implementierung dieser Beschränkungen soll es auch möglich werden diese auf ISM Bereichen im 433 und 868 MHz Band zu benutzen.
+rMesh hat einen besonderen Anspruch an die Effizienz bei der Übertragung von Nachrichten in einem funkbasierten Mesh-Netzwerk. Es soll keine Konkurrenz zu anderen Mesh-Systemen wie MeshTastic, MeshCore oder MeshCom darstellen, sondern eine nützliche Ergänzung. Zu Beginn war es nur für den Einsatz im Amateurfunk konzipiert. Seit Version 1.0.27 kann man einen Preset für den unlizenzierten 868 MHz ISM Bereich einstellen. Es gibt technische Vorkehrungen, damit sich der lizenzierte und unlizenzierte Betrieb von rMesh nicht vermischen können und unabhängig voneinander funktionieren.
 
-Ideal ist die Nutzung von rMesh in kleineren Nutzerkreisen bis zu 40 Personen. So ist rMesh zum Beispiel Ideal als **OV-Telefon** oder für Notfunkzwecke einsetzbar. Für die überregionale Nutzung über große Distanzen und mit sehr vielen Teilnehmern ist rMesh nicht konzipiert.
+Ideal ist die Nutzung von rMesh in kleineren Nutzerkreisen bis zu 40 Personen. So ist rMesh zum Beispiel Ideal als **OV-Telefon** oder für Notfunkzwecke einsetzbar. Für die überregionale Nutzung über große Distanzen und mit sehr vielen Teilnehmern ist rMesh nicht vorgesehen.
 
 Die für viele OM's bekannte Nutzeroberfläche, die nicht nur zufällig an alte Packet Radio Zeiten (Graphic Packet) erinnert, macht die Bedienung am PC sehr einfach und effizient. Aber auch für Benutzer von Mobilen Geräten (Mobiltelefon, Tablet) gibt es eine angepasste Oberfläche, über diese rMesh gut zu Bedienen ist.
 
