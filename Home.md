@@ -10,6 +10,8 @@ Das Projekt **rMesh** wurde von Jochen Färber DH1NFJ gestartet und maßgeblich 
 
 rMesh bietet ausschließlich Weboberflächen für die Nutzung durch Anwender. Es ist daher ein Gerät mit Webbrowser (PC, Mobiltelefon, Tablet etc.) erforderlich. Eine Smartphone-App für rMesh existiert nicht, ebensowenig wird die BLE Schnittstelle der Boards unterstützt.
 
+Falls kein WLAN Netzwerk zur Verfügung steht, mit dem sich der Node verbinden kann, öffnet der Node selbständig einen WLAN Accesspoint, mit dem man sich verbinden kann um auf die Weboberflächen zuzugreifen.
+
 ### Empfangsbestätigung (ACK)
 
 Jede übermittelte Nachricht wird vom Empfänger bestätigt (ACK). Eine Station wiederholt solange die Nachricht, bis sie bestätigt wurde. Bei Überschreitung der erlaubten Versuche, wird die Gegenstation aus den Peers gelöscht und keine Nachricht mehr gesendet, bis ein erneuter **Announce ACK** stattgefunden hat, sich die Stationen also erfolgreich gefunden haben.
