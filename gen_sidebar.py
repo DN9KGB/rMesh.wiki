@@ -55,26 +55,22 @@ def render_page(md_file: Path, is_subpage: bool = False) -> list[str]:
     link = page_link(md_file)
     headings = extract_headings(md_file)
 
-    # Visual indent for sub-pages (e.g. 6.1 under 6)
-    indent = "&nbsp;&nbsp;&nbsp;&nbsp;" if is_subpage else ""
+    # Hierarchy hint for sub-pages (e.g. 6.1 under 6)
+    prefix = "↳ " if is_subpage else ""
 
     lines: list[str] = []
-    if not headings:
-        # No headings → no need for <details>, just a plain link
-        lines.append(f"- {indent}[{title}]({link})")
-        return lines
-
     lines.append("<details>")
     lines.append(
-        f'<summary>{indent}<a href="{link}"><b>{title}</b></a></summary>'
+        f'<summary>{prefix}<a href="{link}"><b>{title}</b></a></summary>'
     )
     lines.append("")
     for level, heading in headings:
         bullet_indent = "  " if level == 3 else ""
         anchor = slugify(heading)
-        lines.append(f"{indent}{bullet_indent}- [{heading}]({link}#{anchor})")
+        lines.append(f"{bullet_indent}- [{heading}]({link}#{anchor})")
     lines.append("")
     lines.append("</details>")
+    lines.append("")
     return lines
 
 
