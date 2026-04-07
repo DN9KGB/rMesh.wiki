@@ -104,7 +104,6 @@
   - [Komplikation: Relay durch uns für Frames Anderer](6.1.-Payload-Komprimierung#komplikation-relay-durch-uns-für-frames-anderer)
   - [Speicher-Aufwand in der Peer-Struktur](6.1.-Payload-Komprimierung#speicher-aufwand-in-der-peer-struktur)
   - [Verfall der Capability-Info](6.1.-Payload-Komprimierung#verfall-der-capability-info)
-- [Empfohlener nächster Schritt](6.1.-Payload-Komprimierung#empfohlener-nächster-schritt)
 
 </details>
 
@@ -137,7 +136,6 @@
   - [Phase 2 — Feasibility & Hysterese](6.2.-Routing-Metric-System#phase-2--feasibility--hysterese)
   - [Phase 3 — Trigger-Updates & UI](6.2.-Routing-Metric-System#phase-3--trigger-updates--ui)
   - [Phase 4 (optional) — ETX / Loss-Rate](6.2.-Routing-Metric-System#phase-4-optional--etx--loss-rate)
-- [10. Verifikation](6.2.-Routing-Metric-System#10-verifikation)
 - [Referenzen](6.2.-Routing-Metric-System#referenzen)
 - [Verhältnis zur ROUTING_INFO-Payload-Idee](6.2.-Routing-Metric-System#verhältnis-zur-routinginfo-payload-idee)
 
