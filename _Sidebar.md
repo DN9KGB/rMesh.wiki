@@ -141,3 +141,22 @@
 
 </details>
 
+<details>
+<summary>↳ <a href="6.3.-Relay-Suppression-und-Buffer-Hygiene"><b>6.3. Relay Suppression und Buffer Hygiene</b></a></summary>
+
+- [Ziel](6.3.-Relay-Suppression-und-Buffer-Hygiene#ziel)
+- [Ist-Zustand (relevant)](6.3.-Relay-Suppression-und-Buffer-Hygiene#ist-zustand-relevant)
+- [Kerngedanke](6.3.-Relay-Suppression-und-Buffer-Hygiene#kerngedanke)
+  - [Hidden-Node-Kette](6.3.-Relay-Suppression-und-Buffer-Hygiene#hidden-node-kette)
+- [Vorgeschlagene Umsetzung](6.3.-Relay-Suppression-und-Buffer-Hygiene#vorgeschlagene-umsetzung)
+  - [Block A — Relay-Suppression](6.3.-Relay-Suppression-und-Buffer-Hygiene#block-a--relay-suppression)
+  - [Block B — Buffer-Hygiene](6.3.-Relay-Suppression-und-Buffer-Hygiene#block-b--buffer-hygiene)
+  - [Block C — Originator-Sparrunden](6.3.-Relay-Suppression-und-Buffer-Hygiene#block-c--originator-sparrunden)
+- [Abwärtskompatibilität](6.3.-Relay-Suppression-und-Buffer-Hygiene#abwärtskompatibilität)
+- [Erwarteter Effekt](6.3.-Relay-Suppression-und-Buffer-Hygiene#erwarteter-effekt)
+- [Risiken](6.3.-Relay-Suppression-und-Buffer-Hygiene#risiken)
+- [Mess-Vorgaben für eine Folge-Stufe](6.3.-Relay-Suppression-und-Buffer-Hygiene#mess-vorgaben-für-eine-folge-stufe)
+- [Mögliche Folge-Stufen (offen, nicht Teil dieses Vorschlags)](6.3.-Relay-Suppression-und-Buffer-Hygiene#mögliche-folge-stufen-offen-nicht-teil-dieses-vorschlags)
+
+</details>
+
