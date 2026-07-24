@@ -35,7 +35,7 @@
 - [2.1.2 Erstkonfiguration über die serielle Konsole](2.-Konfiguration#212-erstkonfiguration-über-die-serielle-konsole)
 - [2.2.1 LoRa](2.-Konfiguration#221-lora)
 - [2.2.2 Setup](2.-Konfiguration#222-setup)
-- [2.2.3 Network](2.-Konfiguration#223-network)
+- [2.2.3 Netzwerk](2.-Konfiguration#223-netzwerk)
 
 </details>
 
