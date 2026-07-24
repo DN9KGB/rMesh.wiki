@@ -34,9 +34,9 @@ rMesh hat einen besonderen Anspruch an die Effizienz bei der Übertragung von Na
 
 Ideal ist die Nutzung von rMesh in kleineren Nutzerkreisen bis zu 40 Personen. So ist rMesh zum Beispiel Ideal als **OV-Telefon** oder für Notfunkzwecke einsetzbar. Für die überregionale Nutzung über große Distanzen und mit sehr vielen Teilnehmern ist rMesh nicht vorgesehen.
 
-Die für viele OM's bekannte Nutzeroberfläche, die nicht nur zufällig an alte Packet Radio Zeiten (Graphic Packet) erinnert, macht die Bedienung am PC sehr einfach und effizient. Aber auch für Benutzer von Mobilen Geräten (Mobiltelefon, Tablet) gibt es eine angepasste Oberfläche, über diese rMesh gut zu Bedienen ist.
+Die für viele OM's bekannte Nutzeroberfläche, die nicht nur zufällig an alte Packet Radio Zeiten (Graphic Packet) erinnert, macht die Bedienung am PC sehr einfach und effizient. Die Oberfläche ist responsiv gestaltet und daher auch für Benutzer von Mobilen Geräten (Mobiltelefon, Tablet) benutzbar.
 
 <img width="714" height="462" alt="grafik" src="https://github.com/user-attachments/assets/45d5055d-0067-4989-a8f0-f9f874041b91" />
 
-<img width="275" height="533" alt="grafik" src="https://github.com/user-attachments/assets/018ae1ef-cf35-4265-a98d-3c45db29cdeb" />
+
 
