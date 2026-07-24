@@ -36,7 +36,8 @@ Ideal ist die Nutzung von rMesh in kleineren Nutzerkreisen bis zu 40 Personen. S
 
 Die für viele OM's bekannte Nutzeroberfläche, die nicht nur zufällig an alte Packet Radio Zeiten (Graphic Packet) erinnert, macht die Bedienung am PC sehr einfach und effizient. Die Oberfläche ist responsiv gestaltet und daher auch für Benutzer von Mobilen Geräten (Mobiltelefon, Tablet) benutzbar.
 
-<img width="714" height="462" alt="grafik" src="https://github.com/user-attachments/assets/45d5055d-0067-4989-a8f0-f9f874041b91" />
+<img width="1396" height="1010" alt="grafik" src="https://github.com/user-attachments/assets/55a8eb1d-0798-44a8-a5a1-a9541698689c" />
+
 
 
 
