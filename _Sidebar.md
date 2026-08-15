@@ -46,6 +46,13 @@
 - [3.2.2 Sammelgruppe (Desktop-WebUI)](3.-Bedienung#322-sammelgruppe-desktop-webui)
 - [3.2.3 Gruppen und Sammelgruppe (Mobile-WebUI)](3.-Bedienung#323-gruppen-und-sammelgruppe-mobile-webui)
 - [3.2.4 Gruppen und Sammelgruppe (Display-Geräte)](3.-Bedienung#324-gruppen-und-sammelgruppe-display-geräte)
+- [3.12.1 Nachrichten-Monitor (`mon 1`)](3.-Bedienung#3121-nachrichten-monitor-mon-1)
+- [3.12.2 JSON-Konsole (`json 1`)](3.-Bedienung#3122-json-konsole-json-1)
+  - [Log-Zeilen](3.-Bedienung#log-zeilen)
+  - [Monitor-Events (benötigt zusätzlich `mon 1`)](3.-Bedienung#monitor-events-benötigt-zusätzlich-mon-1)
+  - [Abfrage-Antworten](3.-Bedienung#abfrage-antworten)
+  - [Roh-Ausgaben](3.-Bedienung#roh-ausgaben)
+  - [Abgrenzung zum Debug-Modus (`dbg 1`)](3.-Bedienung#abgrenzung-zum-debug-modus-dbg-1)
 
 </details>
 
